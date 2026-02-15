@@ -1,0 +1,19 @@
+# Streaming Chat Completion Configuration
+# ----------------------------------------
+
+# Model to use for chat completion
+model: "mistral-large-latest"
+
+# Generation parameters
+temperature: 0.7
+top_p: 1.0
+max_tokens: null  # null = no limit (model default)
+
+# System message (optional)
+system_message: null
+
+# Available models for reference:
+#   - mistral-small-latest
+#   - mistral-medium-latest
+#   - mistral-large-latest
+#   - codestral-latest
